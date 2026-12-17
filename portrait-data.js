@@ -73,9 +73,9 @@
       cells
     };
     const script=document.createElement('script');
-    script.src='wallpaper.js?v=3';
+    script.src='wallpaper.js?v=4';
     document.body.appendChild(script);
   };
   img.onerror=()=>console.error('Could not load the portrait image.');
-  img.src='Screenshot_20261217-233303~2.jpg?v=3';
+  img.src='Screenshot_20261217-233303~2.jpg?v=4';
 })();
