@@ -50,7 +50,7 @@
   const PALETTE = new Array(BUCKETS);
   for (let i = 0; i < BUCKETS; i++) {
     const t = i / (BUCKETS - 1);
-    const v = Math.round(32 + t * 223);
+    const v = Math.round(58 + t * 197);
     // Very subtle cool-silver sheen on brightest highlights while remaining crisp monochrome
     const r = Math.min(255, Math.round(v * (0.97 + 0.03 * t)));
     const g = Math.min(255, Math.round(v * (0.985 + 0.015 * t)));
@@ -240,8 +240,8 @@
       this.zoomProgress = zp;
 
       // Target close-up framing: eyes, bindi, nose, smile, upper mehendi hand & flowing side hair
-      const desiredCloseHeight = 325; // portrait units spanning crown-hair to chin/upper-hand
-      const desiredCloseWidth  = 465; // portrait units spanning left waves to right waves
+      const desiredCloseHeight = 410; // portrait units spanning crown-hair to chin/upper-hand
+      const desiredCloseWidth  = 360; // portrait units spanning left waves to right waves
       const closeScale = Math.min(vh / desiredCloseHeight, vw / desiredCloseWidth);
       const targetScale = Math.max(this.baseScale * 1.48, Math.min(this.baseScale * 2.12, closeScale));
 
@@ -1022,7 +1022,7 @@
     ctx.fillRect(0, 0, vw, vh);
 
     // Font size scales dynamically with camera zoom so characters stay razor-sharp during zoom
-    const fontSize = Math.max(5.5, CELL_H * scale * 1.13);
+    const fontSize = Math.max(5.5, CELL_H * scale * 1.28);
     ctx.font = `500 ${fontSize.toFixed(2)}px "SF Mono", "Menlo", "Consolas", "Liberation Mono", "Courier New", monospace`;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
